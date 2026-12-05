@@ -1,6 +1,6 @@
-<<<<<<< HEAD
+
 # Commercial_website
-=======
+
 # Ex02 Commercial Website
 ## Date:19/11/2026
 
@@ -393,4 +393,4 @@ footer h3 {
 
 ## RESULT
 The program for creating commercial website using CSS Flexbox is executed successfully.
->>>>>>> 2f1482e (Initial commit)
+
